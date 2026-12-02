@@ -1,0 +1,77 @@
+{
+  "band_scales": [
+    0.21695205569267273,
+    0.036622192710638046,
+    0.036622192710638046,
+    0.019999999552965164
+  ],
+  "calls_per_draw": 64,
+  "files": {
+    "README.md": "020a1b893426fbfb3917cb5c982e330a3bdcc2c6d2e3c3404817bb4c47e75588",
+    "angular_kernel.py": "042d6d80c8a15e62ccbb7c872665770bb363fe45153068a6de24fc2c5d6068c4",
+    "identity.py": "8544e5de76e43798e2a578398f22c8eb52bd3666a2ddb98dc010b9fa0d89d88f",
+    "poreaug/__init__.py": "5c6ee7807bfd44af3c780358c2837ea6ef739f13e710b77a4b600e396320369d",
+    "poreaug/diffusion.py": "1562a3aa695b014f835872c1a67ddb4830a427265f8e38867277a34aacf0ec99",
+    "poreaug/fixed_native_ct_diffusion.py": "01d5c3673b014e07b331523537bc456c819c751bf7b29c80be7c045b0584adcf",
+    "poreaug/joint_pair_diffusion.py": "6a43b14609e0bf4349b6185eaaade486b6725aca79034db95dbb00e8f7b6ba97",
+    "poreaug/material_tied_ct_bridge.py": "09e35f28ce33c6c79a2588cb06e9f59ecabddc66c3bd1963a59cedd32f643649",
+    "poreaug/material_translated_pair_diffusion.py": "fb508aae5873a1dcb2b414243645cb20fda4642292eb275d6d3fe4925d1e79b3",
+    "poreaug/models.py": "219d1ff18d273e1f251b9a4e8484a2feb286c27a5a7b226833a80f817e2dbd34",
+    "poreaug/native_detail_pair_diffusion.py": "48b3c107599d7561306c89f1542c6013ab0805b123dd677bf702ee0d6060a25b",
+    "poreaug/resumable_fixed_ct_sampling.py": "11e02b28e151b3c4a9e232071f1183bba7dece2a599e06ef7f56b9d4acc92598",
+    "render.py": "c2f43a5f09d611a97af542213c7b88ac88aaea4e64a182ab1a3619107dafebcc"
+  },
+  "models": {
+    "gaussian": {
+      "process": "angular_v",
+      "sha256": "353bceb35750fa2b8ff4157188be22ddb519048568ba99871687d2e811cd1c37",
+      "state_digest": "f698792412cb3222f03a794f24a8b3d2487f6fd54c2643dd324afb5590253b39",
+      "trained_updates": 5120
+    },
+    "v588": {
+      "process": "label_ct_bridge",
+      "sha256": "f26408220c71e990c64036499ad453f97f0640c8873abdb73e61d38ccbf8fe9c",
+      "trained_updates": 5120
+    }
+  },
+  "native_size": [
+    1024,
+    1024
+  ],
+  "paired_CT_supplied": false,
+  "parameters": 4938980,
+  "reference_means_01": [
+    [
+      0.0002188739599660039,
+      0.3080213963985443,
+      0.15015868842601776,
+      0.7178785800933838
+    ],
+    [
+      8.289995457744226e-05,
+      0.28598734736442566,
+      0.13037541508674622,
+      0.7006750702857971
+    ],
+    [
+      0.0003317595983389765,
+      0.36024031043052673,
+      0.1685958206653595,
+      0.7000610828399658
+    ],
+    [
+      0.000348343193763867,
+      0.3775167763233185,
+      0.1592193841934204,
+      0.6902548670768738
+    ]
+  ],
+  "scope": "Inference source only; local and not a public release.",
+  "stage_order": [
+    "Oil",
+    "WI",
+    "NPI-006",
+    "NPI-012"
+  ],
+  "timesteps": 128
+}
